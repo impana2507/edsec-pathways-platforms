@@ -1,6 +1,0 @@
-- [x] Initialize Git in the project directory
-- [x] Add GitHub repository as origin remote
-- [x] Add all existing files and folders
-- [x] Commit with message 'Initial commit: Upload complete project structure and files'
-- [ ] Push to the main branch (authentication in progress)
-- [ ] Ensure the repository is set to public visibility
